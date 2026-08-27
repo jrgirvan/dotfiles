@@ -1,11 +1,11 @@
 # Aliases
 
 # Editor
-alias vim='$(mise where neovim@0.11.7)/bin/nvim'
-alias v='NVIM_APPNAME=nvim-v12 $(mise where neovim@0.12.3)/bin/nvim'
+alias vim=nvim
+alias v=nvim
 
-# Neovim 0.12 until i know is stable and i can switch to it as default
-alias v11='$(mise where neovim@0.11.7)/bin/nvim'
+# Neovim 0.11 config (kept as fallback)
+alias v11='NVIM_APPNAME=nvim-old $(mise where neovim@0.11.7)/bin/nvim'
 
 # Core utils
 alias cat='bat --no-pager'

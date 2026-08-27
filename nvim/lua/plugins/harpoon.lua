@@ -1,41 +1,42 @@
-return {
-    "ThePrimeagen/harpoon",
-    branch = "harpoon2",
-    dependencies = {
-        "plenary"
-    },
-    --[[
-    config = function()
-        local harpoon = require("harpoon")
-        -- REQUIRED
-        harpoon:setup()
-        -- REQUIRED
+-- vim.pack.add is in lua/plugins/pack.lua
+-- vim.pack.add({ { src = "https://github.com/theprimeagen/harpoon", version = "harpoon2", }, })
+--
+local harpoon = require("harpoon")
 
-        vim.keymap.set("n", "<leader>a", function() harpoon:list():append() end)
-        vim.keymap.set("n", "<C-e>", function() harpoon.ui:toggle_quick_menu(harpoon:list()) end)
+harpoon:setup()
 
-        vim.keymap.set("n", "<C-h>", function() harpoon:list():select(1) end)
-        vim.keymap.set("n", "<C-j>", function() harpoon:list():select(2) end)
-        vim.keymap.set("n", "<C-k>", function() harpoon:list():select(3) end)
-        vim.keymap.set("n", "<C-l>", function() harpoon:list():select(4) end)
-    end
-    --]]
-    config = function()
-        local harpoon = require("harpoon")
+vim.keymap.set("n", "<leader>q", function()
+	harpoon:list():prepend()
+end)
+vim.keymap.set("n", "<leader>a", function()
+	harpoon:list():add()
+end)
+vim.keymap.set("n", "<C-e>", function()
+	harpoon.ui:toggle_quick_menu(harpoon:list())
+end)
 
-        harpoon:setup()
+vim.keymap.set("n", "<C-h>", function()
+	harpoon:list():select(1)
+end)
+vim.keymap.set("n", "<C-j>", function()
+	harpoon:list():select(2)
+end)
+vim.keymap.set("n", "<C-k>", function()
+	harpoon:list():select(3)
+end)
+vim.keymap.set("n", "<C-l>", function()
+	harpoon:list():select(4)
+end)
 
-        vim.keymap.set("n", "<leader>q", function() harpoon:list():prepend() end)
-        vim.keymap.set("n", "<leader>a", function() harpoon:list():add() end)
-        vim.keymap.set("n", "<C-e>", function() harpoon.ui:toggle_quick_menu(harpoon:list()) end)
-
-        vim.keymap.set("n", "<C-h>", function() harpoon:list():select(1) end)
-        vim.keymap.set("n", "<C-j>", function() harpoon:list():select(2) end)
-        vim.keymap.set("n", "<C-k>", function() harpoon:list():select(3) end)
-        vim.keymap.set("n", "<C-l>", function() harpoon:list():select(4) end)
-        vim.keymap.set("n", "<leader><C-h>", function() harpoon:list():replace_at(1) end)
-        vim.keymap.set("n", "<leader><C-j>", function() harpoon:list():replace_at(2) end)
-        vim.keymap.set("n", "<leader><C-k>", function() harpoon:list():replace_at(3) end)
-        vim.keymap.set("n", "<leader><C-l>", function() harpoon:list():replace_at(4) end)
-    end
-}
+vim.keymap.set("n", "<leader><C-h>", function()
+	harpoon:list():replace_at(1)
+end)
+vim.keymap.set("n", "<leader><C-j>", function()
+	harpoon:list():replace_at(2)
+end)
+vim.keymap.set("n", "<leader><C-k>", function()
+	harpoon:list():replace_at(3)
+end)
+vim.keymap.set("n", "<leader><C-l>", function()
+	harpoon:list():replace_at(4)
+end)

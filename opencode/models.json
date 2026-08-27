@@ -1,0 +1,654 @@
+{
+    "object": "list",
+    "total": 54,
+    "data": [
+        {
+            "slug": "DeepSeek-V4-Pro",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c70cd92a-10c0-4479-9b11-cd42f7f7aa36",
+                "ai_provider_id": "f0529938-67b0-11ef-9c04-1235d6b0b075",
+                "integration_id": "0963f7c0-f630-48cc-ad8c-3948923eb07e"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "Kimi-K2.6",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c70cd92a-10c0-4479-9b11-cd42f7f7aa36",
+                "ai_provider_id": "f0529938-67b0-11ef-9c04-1235d6b0b075",
+                "integration_id": "0963f7c0-f630-48cc-ad8c-3948923eb07e"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "Kimi-K2.7-Code",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c70cd92a-10c0-4479-9b11-cd42f7f7aa36",
+                "ai_provider_id": "f0529938-67b0-11ef-9c04-1235d6b0b075",
+                "integration_id": "0963f7c0-f630-48cc-ad8c-3948923eb07e"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "amazon.titan-embed-text-v1",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "amazon.titan-embed-text-v2:0",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "anthropic.claude-haiku-4-5@20251001",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "9d3e05f7-1a31-458d-9b12-0d8a612474c9",
+                "ai_provider_id": "76cf26c8-03cf-11ef-9c04-1235d6b0b075",
+                "integration_id": "f1d680c1-d11b-4d07-a6ea-3c00967481ee"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "anthropic.claude-opus-4-5@20251101",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "9d3e05f7-1a31-458d-9b12-0d8a612474c9",
+                "ai_provider_id": "76cf26c8-03cf-11ef-9c04-1235d6b0b075",
+                "integration_id": "f1d680c1-d11b-4d07-a6ea-3c00967481ee"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "anthropic.claude-opus-4-6",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "9d3e05f7-1a31-458d-9b12-0d8a612474c9",
+                "ai_provider_id": "76cf26c8-03cf-11ef-9c04-1235d6b0b075",
+                "integration_id": "f1d680c1-d11b-4d07-a6ea-3c00967481ee"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "anthropic.claude-opus-4-7",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "9d3e05f7-1a31-458d-9b12-0d8a612474c9",
+                "ai_provider_id": "76cf26c8-03cf-11ef-9c04-1235d6b0b075",
+                "integration_id": "f1d680c1-d11b-4d07-a6ea-3c00967481ee"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "anthropic.claude-opus-4-8",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "9d3e05f7-1a31-458d-9b12-0d8a612474c9",
+                "ai_provider_id": "76cf26c8-03cf-11ef-9c04-1235d6b0b075",
+                "integration_id": "f1d680c1-d11b-4d07-a6ea-3c00967481ee"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "anthropic.claude-opus-5",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "9d3e05f7-1a31-458d-9b12-0d8a612474c9",
+                "ai_provider_id": "76cf26c8-03cf-11ef-9c04-1235d6b0b075",
+                "integration_id": "f1d680c1-d11b-4d07-a6ea-3c00967481ee"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "anthropic.claude-sonnet-4-5@20250929",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "9d3e05f7-1a31-458d-9b12-0d8a612474c9",
+                "ai_provider_id": "76cf26c8-03cf-11ef-9c04-1235d6b0b075",
+                "integration_id": "f1d680c1-d11b-4d07-a6ea-3c00967481ee"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "anthropic.claude-sonnet-4-6",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "9d3e05f7-1a31-458d-9b12-0d8a612474c9",
+                "ai_provider_id": "76cf26c8-03cf-11ef-9c04-1235d6b0b075",
+                "integration_id": "f1d680c1-d11b-4d07-a6ea-3c00967481ee"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "anthropic.claude-sonnet-5",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "9d3e05f7-1a31-458d-9b12-0d8a612474c9",
+                "ai_provider_id": "76cf26c8-03cf-11ef-9c04-1235d6b0b075",
+                "integration_id": "f1d680c1-d11b-4d07-a6ea-3c00967481ee"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gemini-3.1-flash-lite",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c4a0237d-04e7-4afb-b287-cb8327823865",
+                "ai_provider_id": "76cf26c8-03cf-11ef-9c04-1235d6b0b075",
+                "integration_id": "bfb10741-f297-4e14-9aeb-e112c3ea9a3f"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gemini-3.1-pro-preview",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "a3ca8fa8-f73a-4ec3-aac9-a270e42f183b",
+                "ai_provider_id": "76cf26c8-03cf-11ef-9c04-1235d6b0b075",
+                "integration_id": "03b86361-a9c7-43a3-aec4-8aa74d44cd76"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gemini-3.5-flash",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c4a0237d-04e7-4afb-b287-cb8327823865",
+                "ai_provider_id": "76cf26c8-03cf-11ef-9c04-1235d6b0b075",
+                "integration_id": "bfb10741-f297-4e14-9aeb-e112c3ea9a3f"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gemini-3.5-flash-lite",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c4a0237d-04e7-4afb-b287-cb8327823865",
+                "ai_provider_id": "76cf26c8-03cf-11ef-9c04-1235d6b0b075",
+                "integration_id": "bfb10741-f297-4e14-9aeb-e112c3ea9a3f"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gemini-3.7-flash",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c4a0237d-04e7-4afb-b287-cb8327823865",
+                "ai_provider_id": "76cf26c8-03cf-11ef-9c04-1235d6b0b075",
+                "integration_id": "bfb10741-f297-4e14-9aeb-e112c3ea9a3f"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gemini-3.8-flash",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c4a0237d-04e7-4afb-b287-cb8327823865",
+                "ai_provider_id": "76cf26c8-03cf-11ef-9c04-1235d6b0b075",
+                "integration_id": "bfb10741-f297-4e14-9aeb-e112c3ea9a3f"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gemini-embedding-2",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c4a0237d-04e7-4afb-b287-cb8327823865",
+                "ai_provider_id": "76cf26c8-03cf-11ef-9c04-1235d6b0b075",
+                "integration_id": "bfb10741-f297-4e14-9aeb-e112c3ea9a3f"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "global.anthropic.claude-fable-5-1",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "global.anthropic.claude-haiku-5-5",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "global.anthropic.claude-opus-4-5-20251101-v1:0",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "global.anthropic.claude-opus-4-6-v1",
+            "base_model_slug": "anthropic.claude-opus-4-6-v1:0",
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "global.anthropic.claude-opus-4-7",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "global.anthropic.claude-opus-4-8",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "global.anthropic.claude-opus-5",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "global.anthropic.claude-opus-5-5",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "global.anthropic.claude-sonnet-4-5-20250929-v1:0",
+            "base_model_slug": "anthropic.claude-sonnet-4-5-20250929-v1:0",
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "global.anthropic.claude-sonnet-4-6",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "global.anthropic.claude-sonnet-5",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "global.anthropic.claude-sonnet-5-5",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "global.moonshotai.kimi-k3",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "a84499a2-570f-423a-af12-30da451b24d7",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd2b7e00-220d-4508-b54a-c00753cbc416"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gpt-5-mini",
+            "base_model_slug": "gpt-5-mini",
+            "provider_count": 2,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "6c2dca03-be28-4233-b65a-6244fe4c99e1",
+                "ai_provider_id": "05defd2e-31ce-11ee-b93b-0e06f1aa7f7c",
+                "integration_id": "02ef0cd6-20da-46f5-af46-858c7a56cdc3"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gpt-5-nano",
+            "base_model_slug": "gpt-5-nano",
+            "provider_count": 2,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "6c2dca03-be28-4233-b65a-6244fe4c99e1",
+                "ai_provider_id": "05defd2e-31ce-11ee-b93b-0e06f1aa7f7c",
+                "integration_id": "02ef0cd6-20da-46f5-af46-858c7a56cdc3"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gpt-5.2",
+            "base_model_slug": "gpt-5.2",
+            "provider_count": 2,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "6c2dca03-be28-4233-b65a-6244fe4c99e1",
+                "ai_provider_id": "05defd2e-31ce-11ee-b93b-0e06f1aa7f7c",
+                "integration_id": "02ef0cd6-20da-46f5-af46-858c7a56cdc3"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gpt-5.4",
+            "base_model_slug": "gpt-5.4",
+            "provider_count": 2,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "6c2dca03-be28-4233-b65a-6244fe4c99e1",
+                "ai_provider_id": "05defd2e-31ce-11ee-b93b-0e06f1aa7f7c",
+                "integration_id": "02ef0cd6-20da-46f5-af46-858c7a56cdc3"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gpt-5.4-mini",
+            "base_model_slug": "gpt-5.4-mini",
+            "provider_count": 2,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "6c2dca03-be28-4233-b65a-6244fe4c99e1",
+                "ai_provider_id": "05defd2e-31ce-11ee-b93b-0e06f1aa7f7c",
+                "integration_id": "02ef0cd6-20da-46f5-af46-858c7a56cdc3"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gpt-5.4-nano",
+            "base_model_slug": "gpt-5.4-nano",
+            "provider_count": 2,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "6c2dca03-be28-4233-b65a-6244fe4c99e1",
+                "ai_provider_id": "05defd2e-31ce-11ee-b93b-0e06f1aa7f7c",
+                "integration_id": "02ef0cd6-20da-46f5-af46-858c7a56cdc3"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gpt-5.4-pro",
+            "base_model_slug": "gpt-5.4-pro",
+            "provider_count": 2,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "6c2dca03-be28-4233-b65a-6244fe4c99e1",
+                "ai_provider_id": "05defd2e-31ce-11ee-b93b-0e06f1aa7f7c",
+                "integration_id": "02ef0cd6-20da-46f5-af46-858c7a56cdc3"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gpt-5.5",
+            "base_model_slug": "gpt-5.5",
+            "provider_count": 2,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "6c2dca03-be28-4233-b65a-6244fe4c99e1",
+                "ai_provider_id": "05defd2e-31ce-11ee-b93b-0e06f1aa7f7c",
+                "integration_id": "02ef0cd6-20da-46f5-af46-858c7a56cdc3"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gpt-5.6-luna",
+            "base_model_slug": "gpt-5.6-luna",
+            "provider_count": 2,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "6c2dca03-be28-4233-b65a-6244fe4c99e1",
+                "ai_provider_id": "05defd2e-31ce-11ee-b93b-0e06f1aa7f7c",
+                "integration_id": "02ef0cd6-20da-46f5-af46-858c7a56cdc3"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gpt-5.6-sol",
+            "base_model_slug": "gpt-5.6-sol",
+            "provider_count": 2,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "6c2dca03-be28-4233-b65a-6244fe4c99e1",
+                "ai_provider_id": "05defd2e-31ce-11ee-b93b-0e06f1aa7f7c",
+                "integration_id": "02ef0cd6-20da-46f5-af46-858c7a56cdc3"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gpt-5.6-terra",
+            "base_model_slug": "gpt-5.6-terra",
+            "provider_count": 2,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "6c2dca03-be28-4233-b65a-6244fe4c99e1",
+                "ai_provider_id": "05defd2e-31ce-11ee-b93b-0e06f1aa7f7c",
+                "integration_id": "02ef0cd6-20da-46f5-af46-858c7a56cdc3"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gpt-6-astra",
+            "base_model_slug": "gpt-6-astra",
+            "provider_count": 2,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "6c2dca03-be28-4233-b65a-6244fe4c99e1",
+                "ai_provider_id": "05defd2e-31ce-11ee-b93b-0e06f1aa7f7c",
+                "integration_id": "02ef0cd6-20da-46f5-af46-858c7a56cdc3"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gpt-6-luna",
+            "base_model_slug": "gpt-6-luna",
+            "provider_count": 2,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "6c2dca03-be28-4233-b65a-6244fe4c99e1",
+                "ai_provider_id": "05defd2e-31ce-11ee-b93b-0e06f1aa7f7c",
+                "integration_id": "02ef0cd6-20da-46f5-af46-858c7a56cdc3"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gpt-6-sol",
+            "base_model_slug": "gpt-6-sol",
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "dfbe8dc2-6211-4053-bc17-718b3e8a7e2f",
+                "ai_provider_id": "05defd2e-31ce-11ee-b93b-0e06f1aa7f7c",
+                "integration_id": "bb12eca9-6c58-4e9c-96bf-00d4a10551be"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "gpt-6.1-sol",
+            "base_model_slug": "gpt-6.1-sol",
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "dfbe8dc2-6211-4053-bc17-718b3e8a7e2f",
+                "ai_provider_id": "05defd2e-31ce-11ee-b93b-0e06f1aa7f7c",
+                "integration_id": "bb12eca9-6c58-4e9c-96bf-00d4a10551be"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "us.openai.gpt-6-astra",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "us.openai.gpt-6-luna",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "us.openai.gpt-6-sol",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        },
+        {
+            "slug": "us.openai.gpt-6.1-sol",
+            "base_model_slug": null,
+            "provider_count": 1,
+            "supported_providers": null,
+            "provider_details": {
+                "id": "c42cb645-9967-4e00-b0ba-9e650434378b",
+                "ai_provider_id": "2a4c9504-d350-11ee-9c04-1235d6b0b075",
+                "integration_id": "dd848ec3-ec08-4b79-9d5b-11f4853ede30"
+            },
+            "object": "provider"
+        }
+    ]
+}

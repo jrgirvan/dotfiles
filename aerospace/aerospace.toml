@@ -59,7 +59,7 @@ alt-c = 'close --quit-if-last-window'
 alt-e = 'exec-and-forget open -n /Volumes/Macintosh\ HD/Applications/Marta.app'
 alt-v = 'layout floating tiling'
 alt-p = 'mode resize'
-alt-j = 'join-with right'
+alt-shift-j = 'join-with right'
 alt-f = 'fullscreen'
 alt-w = 'mode join'
 

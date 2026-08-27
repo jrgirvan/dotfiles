@@ -6,8 +6,8 @@ path = "~/dotfiles"
 startup_command = "tmux rename-window 'editor' && tmux send-keys 'v .' Enter && tmux new-window -n 'vcs' && tmux send-keys 'lazyjj' Enter && tmux select-window -t 'editor'"
 
 [[session]]
-name = "nvim-v12"
-path = "~/dotfiles/nvim-v12"
+name = "nvim"
+path = "~/dotfiles/nvim"
 startup_command = "tmux rename-window 'editor' && tmux send-keys 'v .' Enter && tmux new-window -n 'vcs' && tmux send-keys 'lazyjj' Enter && tmux select-window -t 'editor'"
 
 [[session]]

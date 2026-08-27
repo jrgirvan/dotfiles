@@ -1,164 +1,296 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "provider": {
+  "providers": {
     "portkey": {
-      "npm": "@ai-sdk/openai-compatible",
-      "name": "PortKey",
-      "options": {
-        "baseURL": "https://llm-gateway.xgw.xero-test.com/v1"
-      },
       "models": {
-        "@openai/o4-mini": {
-          "name": "o4-mini",
-          "contextWindow": 128000
+        "@azure-open-weight/DeepSeek-V4-Pro": {
+          "limit": { "context": 1000000 },
+          "name": "DeepSeek V4 Pro - Azure"
         },
-        "@openai/gpt-5.4-pro": {
-          "name": "gpt-5.4-pro",
-          "contextWindow": 1050000
+        "@azure-open-weight/Kimi-K2.6": {
+          "limit": { "context": 1000000 },
+          "name": "Kimi K2.6 - Azure"
         },
-        "@openai/gpt-5.4-nano": {
-          "name": "gpt-5.4-nano",
-          "contextWindow": 400000
+        "@azure-open-weight/Kimi-K2.7-Code": {
+          "limit": { "context": 1000000 },
+          "name": "Kimi K2.7 Code - Azure"
         },
-        "@openai/gpt-5.4-mini": {
-          "name": "gpt-5.4-mini",
-          "contextWindow": 400000
+        "@azure-openai/gpt-6-sol": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-6 Sol - Azure"
         },
-        "@openai/gpt-5.4": {
-          "name": "gpt-5.4",
-          "contextWindow": 1050000
+        "@azure-openai/gpt-6.1-sol": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-6.1 Sol - Azure"
         },
-        "@openai/gpt-5.5": {
-          "name": "gpt-5.5",
-          "contextWindow": 272000
-        },
-        "@openai/gpt-5.2-codex": {
-          "name": "gpt-5.2-codex",
-          "contextWindow": 128000
-        },
-        "@openai/gpt-5.2": {
-          "name": "gpt-5.2",
-          "contextWindow": 128000
-        },
-        "@openai/gpt-5-nano": {
-          "name": "gpt-5-nano",
-          "contextWindow": 128000
-        },
-        "@openai/gpt-5-mini": {
-          "name": "gpt-5-mini",
-          "contextWindow": 128000
-        },
-        "@openai/gpt-5": {
-          "name": "gpt-5",
-          "contextWindow": 128000
-        },
-        "@bedrock/global.anthropic.claude-sonnet-4-6": {
-          "name": "global.anthropic.claude-sonnet-4-6",
-          "contextWindow": 200000
-        },
-        "@bedrock/global.anthropic.claude-sonnet-4-5-20250929-v1:0": {
-          "name": "global.anthropic.claude-sonnet-4-5-20250929-v1:0",
-          "contextWindow": 200000
-        },
-        "@bedrock/global.anthropic.claude-opus-4-6-v1": {
-          "name": "global.anthropic.claude-opus-4-6-v1",
-          "contextWindow": 200000
-        },
-        "@bedrock/global.anthropic.claude-opus-4-7": {
-          "name": "global.anthropic.claude-opus-4-7",
-          "contextWindow": 128000
-        },
-        "@bedrock/global.anthropic.claude-opus-4-8": {
-          "name": "global.anthropic.claude-opus-4-8",
-          "contextWindow": 128000
-        },
-        "@bedrock/global.anthropic.claude-opus-4-5-20251101-v1:0": {
-          "name": "global.anthropic.claude-opus-4-5-20251101-v1:0",
-          "contextWindow": 200000
-        },
-        "@bedrock/global.anthropic.claude-haiku-4-5-20251001-v1:0": {
-          "name": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
-          "contextWindow": 200000
-        },
-        "@vertexai/gemini-embedding-001": {
-          "name": "gemini-embedding-001",
-          "contextWindow": 8192
-        },
-        "@vertexai/gemini-3.5-flash": {
-          "name": "gemini-3.5-flash",
-          "contextWindow": 2000000
-        },
-        "@vertexai/gemini-3.1-pro-preview": {
-          "name": "gemini-3.1-pro-preview",
-          "contextWindow": 2000000
-        },
-        "@vertexai/gemini-3.1-flash-lite-preview": {
-          "name": "gemini-3.1-flash-lite-preview",
-          "contextWindow": 1000000
-        },
-        "@vertexai/gemini-3-pro-preview": {
-          "name": "gemini-3-pro-preview",
-          "contextWindow": 2000000
-        },
-        "@vertexai/gemini-2.5-pro": {
-          "name": "gemini-2.5-pro",
-          "contextWindow": 2000000
-        },
-        "@vertexai/gemini-2.5-flash-lite": {
-          "name": "gemini-2.5-flash-lite",
-          "contextWindow": 1000000
-        },
-        "@vertexai/gemini-2.5-flash": {
-          "name": "gemini-2.5-flash",
-          "contextWindow": 1000000
-        },
-        "@bedrock/amazon.titan-embed-text-v2:0": {
-          "name": "amazon.titan-embed-text-v2:0",
-          "contextWindow": 8192
+        "@bedrock-open-weight/global.moonshotai.kimi-k3": {
+          "limit": { "context": 1000000 },
+          "name": "Kimi K3 - Bedrock"
         },
         "@bedrock/amazon.titan-embed-text-v1": {
-          "name": "amazon.titan-embed-text-v1",
-          "contextWindow": 8192
+          "limit": { "context": 1000000 },
+          "name": "Titan Text Embeddings V1 - Bedrock"
+        },
+        "@bedrock/amazon.titan-embed-text-v2:0": {
+          "limit": { "context": 1000000 },
+          "name": "Titan Text Embeddings V2 - Bedrock"
+        },
+        "@bedrock/global.anthropic.claude-fable-5-1": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Fable 5.1 - Bedrock"
+        },
+        "@bedrock/global.anthropic.claude-haiku-4-5-20251001-v1:0": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Haiku 4.5 - Bedrock"
+        },
+        "@bedrock/global.anthropic.claude-haiku-5-5": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Haiku 5.5 - Bedrock"
+        },
+        "@bedrock/global.anthropic.claude-opus-4-5-20251101-v1:0": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Opus 4.5 - Bedrock"
+        },
+        "@bedrock/global.anthropic.claude-opus-4-6-v1": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Opus 4.6 - Bedrock"
+        },
+        "@bedrock/global.anthropic.claude-opus-4-7": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Opus 4.7 - Bedrock"
+        },
+        "@bedrock/global.anthropic.claude-opus-4-8": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Opus 4.8 - Bedrock"
+        },
+        "@bedrock/global.anthropic.claude-opus-5": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Opus 5 - Bedrock"
+        },
+        "@bedrock/global.anthropic.claude-opus-5-5": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Opus 5.5 - Bedrock"
+        },
+        "@bedrock/global.anthropic.claude-sonnet-4-5-20250929-v1:0": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Sonnet 4.5 - Bedrock"
+        },
+        "@bedrock/global.anthropic.claude-sonnet-4-6": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Sonnet 4.6 - Bedrock"
+        },
+        "@bedrock/global.anthropic.claude-sonnet-5": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Sonnet 5 - Bedrock"
+        },
+        "@bedrock/global.anthropic.claude-sonnet-5-5": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Sonnet 5.5 - Bedrock"
+        },
+        "@bedrock/us.openai.gpt-6-astra": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-6 Astra - Bedrock"
+        },
+        "@bedrock/us.openai.gpt-6-luna": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-6 Luna - Bedrock"
+        },
+        "@bedrock/us.openai.gpt-6-sol": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-6 Sol - Bedrock"
+        },
+        "@bedrock/us.openai.gpt-6.1-sol": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-6.1 Sol - Bedrock"
+        },
+        "@openai/gpt-5-mini": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-5 Mini - OpenAI"
+        },
+        "@openai/gpt-5-nano": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-5 Nano - OpenAI"
+        },
+        "@openai/gpt-5.2": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-5.2 - OpenAI"
+        },
+        "@openai/gpt-5.4": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-5.4 - OpenAI"
+        },
+        "@openai/gpt-5.4-mini": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-5.4 Mini - OpenAI"
+        },
+        "@openai/gpt-5.4-nano": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-5.4 Nano - OpenAI"
+        },
+        "@openai/gpt-5.4-pro": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-5.4 Pro - OpenAI"
+        },
+        "@openai/gpt-5.5": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-5.5 - OpenAI"
+        },
+        "@openai/gpt-5.6-luna": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-5.6 Luna - OpenAI"
+        },
+        "@openai/gpt-5.6-sol": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-5.6 Sol - OpenAI"
+        },
+        "@openai/gpt-5.6-terra": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-5.6 Terra - OpenAI"
+        },
+        "@openai/gpt-6-astra": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-6 Astra - OpenAI",
+          "package": "@opencode/ai/providers/openai-compatible/responses"
+        },
+        "@openai/gpt-6-luna": {
+          "limit": { "context": 1000000 },
+          "name": "GPT-6 Luna - OpenAI"
+        },
+        "@vertex-ai-claude-models/anthropic.claude-haiku-4-5@20251001": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Haiku 4.5 - Vertex"
+        },
+        "@vertex-ai-claude-models/anthropic.claude-opus-4-5@20251101": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Opus 4.5 - Vertex"
+        },
+        "@vertex-ai-claude-models/anthropic.claude-opus-4-6": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Opus 4.6 - Vertex"
+        },
+        "@vertex-ai-claude-models/anthropic.claude-opus-4-7": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Opus 4.7 - Vertex"
+        },
+        "@vertex-ai-claude-models/anthropic.claude-opus-4-8": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Opus 4.8 - Vertex"
+        },
+        "@vertex-ai-claude-models/anthropic.claude-opus-5": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Opus 5 - Vertex"
+        },
+        "@vertex-ai-claude-models/anthropic.claude-sonnet-4-5@20250929": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Sonnet 4.5 - Vertex"
+        },
+        "@vertex-ai-claude-models/anthropic.claude-sonnet-4-6": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Sonnet 4.6 - Vertex"
+        },
+        "@vertex-ai-claude-models/anthropic.claude-sonnet-5": {
+          "limit": { "context": 1000000 },
+          "name": "Claude Sonnet 5 - Vertex"
+        },
+        "@vertexai-preview/gemini-3.1-pro-preview": {
+          "limit": { "context": 1000000 },
+          "name": "Gemini 3.1 Pro Preview - Vertex"
+        },
+        "@vertexai-us/gemini-3.1-flash-lite": {
+          "limit": { "context": 1000000 },
+          "name": "Gemini 3.1 Flash Lite - Vertex"
+        },
+        "@vertexai-us/gemini-3.5-flash": {
+          "limit": { "context": 1000000 },
+          "name": "Gemini 3.5 Flash - Vertex"
+        },
+        "@vertexai-us/gemini-3.5-flash-lite": {
+          "limit": { "context": 1000000 },
+          "name": "Gemini 3.5 Flash Lite - Vertex"
+        },
+        "@vertexai-us/gemini-3.7-flash": {
+          "limit": { "context": 1000000 },
+          "name": "Gemini 3.7 Flash - Vertex"
+        },
+        "@vertexai-us/gemini-3.8-flash": {
+          "limit": { "context": 1000000 },
+          "name": "Gemini 3.8 Flash - Vertex"
+        },
+        "@vertexai-us/gemini-embedding-2": {
+          "limit": { "context": 1000000 },
+          "name": "Gemini Embedding 2 - Vertex"
         }
-
+      },
+      "name": "PortKey",
+      "package": "aisdk:@ai-sdk/openai-compatible",
+      "settings": {
+        "baseURL": "https://llm-gateway.xgw.xero-test.com/v1"
       }
     }
   },
   "plugin": [
     "superpowers@git+https://github.com/obra/superpowers.git",
-    "@khalilgharbaoui/opencode-claude-code-plugin",
-    "opencode-claude-bridge"
+    "/Users/john.girvan/personal/opencode-claude-bridge/dist"
   ],
   "agent": {
-    "compaction": {
-      "mode": "subagent",
-      "model": "portkey/@openai/gpt-5.4-nano"
-    },
     "build": {
       "mode": "primary",
-      "model": "portkey/@openai/gpt-5.4",
+      "model": "github-copilot/gpt-6.1-sol",
       "tools": {
-        "write": true,
+        "bash": true,
         "edit": true,
-        "bash": true
+        "write": true
       }
     },
-    "plan": {
-      "mode": "primary",
-      "model": "portkey/@openai/gpt-5.4",
-      "tools": {
-        "write": false,
-        "edit": false,
-        "bash": false
-      }
-    },
-    "general": {
+    "compaction": {
       "mode": "subagent",
-      "model": "portkey/@openai/gpt-5.4-mini"
+      "model": "github-copilot/gpt-6-sol"
     },
     "explore": {
       "mode": "subagent",
-      "model": "portkey/@openai/gpt-5.4-mini"
+      "model": "github-copilot/gpt-6-luna"
+    },
+    "general": {
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-5-5"
+    },
+    "plan": {
+      "mode": "primary",
+      "model": "github-copilot/gpt-6-astra",
+      "tools": {
+        "bash": false,
+        "edit": false,
+        "write": false
+      }
+    }
+  },
+  "mcp": {
+    "atlassian": {
+      "type": "remote",
+      "url": "https://mcp.atlassian.com/v2/mcp",
+      "enabled": true
+    },
+    "deja": {
+      "command": [
+        "/Users/john.girvan/.local/share/mise/installs/npm-vshulcz-deja-vu/0.23.5/node_modules/.mise/@vshulcz+deja-vu-darwin-arm64@0.23.5/node_modules/@vshulcz/deja-vu-darwin-arm64/bin/deja",
+        "mcp"
+      ],
+      "type": "local"
+    },
+    "servers": {
+      "sumo-logic": {
+        "type": "remote",
+        "url": "https://mcp.us2.sumologic.com/mcp"
+      },
+      "newrelic": {
+        "type": "remote",
+        "url": "https://mcp.newrelic.com/mcp/",
+        "oauth": false,
+        "headers": {
+          "api-key": "{env:NEWRELIC_API_KEY}",
+          "include-tags": "discovery,alerting,data-access"
+        }
+      }
     }
   }
 }

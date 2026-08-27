@@ -1,3 +1,4 @@
+onboarding = false
 # herdr config - translated from tmux/tmux.conf
 # Docs: https://herdr.dev/docs/configuration/
 
@@ -46,6 +47,7 @@ tab_bar_position = "top"
 # a directory or a process name. They are custom `$` tokens fed by
 # herdr/scripts/herdr-status, which must be running. Without it these render
 # empty. Built-in tokens here: workspace, state_icon, branch, git_status.
+agent_panel_sort = "spaces"
 [ui.sidebar.spaces]
 row_gap = 0
 rows = [

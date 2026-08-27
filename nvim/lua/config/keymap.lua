@@ -28,6 +28,14 @@ vim.keymap.set("n", "<C-l>", ":set hlsearch!<cr><C-l>", { desc = "Toggle search 
 -- Toggle visible whitespace characters
 vim.keymap.set("n", "<leader>l", ":set list!<cr>", { desc = "Toggle [l]istchars" })
 
+-- Toggle text wrapping (with nicer wrapping options)
+vim.keymap.set("n", "<leader>w", function()
+	local wrap = not vim.opt.wrap:get()
+	vim.opt.wrap = wrap
+	vim.opt.linebreak = wrap
+	vim.opt.breakindent = wrap
+end, { desc = "Toggle [w]rap" })
+
 -- Diagnostic keymaps
 vim.keymap.set("n", "<leader>q", vim.diagnostic.setloclist, { desc = "Open diagnostic [Q]uickfix list" })
 
