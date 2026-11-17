@@ -19,7 +19,9 @@ def run(*argv, **kwargs):
 
 def main():
     dependencies = Path(os.environ["REX_TEST_NODE_MODULES"]).resolve()
-    for path in [CONFIG / "workspace.lua", CONFIG / "restore.lua", CONFIG / "watch.lua"]:
+    for path in [CONFIG / "workspace.lua", CONFIG / "restore.lua", CONFIG / "watch.lua",
+                 CONFIG / "picker.lua", CONFIG / "bookmarks.lua", CONFIG / "session_history.lua",
+                 CONFIG / "tests/picker_test.lua"]:
         source = path.read_text()
         formatted = subprocess.run(
             ["stylua", "--syntax", "Lua51", "--indent-type", "Spaces", "--indent-width", "2",
@@ -32,6 +34,7 @@ def main():
             raise SystemExit(f"Lua formatting mismatch: {path}")
     run("zsh", "-n", str(DOTFILES / "zsh/conf.d/95-rex-restore.zsh"))
     run("rex", "--autostart=false", "config", "check", str(CONFIG / "init.lua"))
+    run("lua", "rex/tests/picker_test.lua")
     for path in [CONFIG / "runtime.py", *sorted((CONFIG / "tests").glob("*.py"))]:
         compile(path.read_text(), str(path), "exec")
     temporary_root = os.environ.get("REX_TEST_TMPDIR", str(Path(tempfile.gettempdir()) / "opencode"))

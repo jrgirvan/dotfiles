@@ -1,5 +1,86 @@
 # Rex workspace restoration
 
+## Keyboard navigation and copy mode
+
+Move between panes with **Ctrl+a, then h/j/k/l** (left/down/up/right).
+To navigate terminal text and scrollback instead, press **Ctrl+a, then [**.
+This enters Rex's native copy mode; the connected app must support
+`pane.copy_mode.enter` (verified with macOS snapshot.2104).
+The default **Cmd+Shift+C** entry shortcut remains available too.
+
+Inside copy mode, Rex supplies these keys without additional Lua bindings:
+
+| Key | Behavior |
+| --- | --- |
+| `h/j/k/l` or arrow keys | Move the copy cursor. |
+| `w/b/e` | Move forward/backward by word, or to a word's end. |
+| `0` / `$` | Move to the start/end of the line. |
+| `g` / `G` | Move to the top/bottom of history. |
+| `Ctrl+u` / `Ctrl+d` | Move up/down half a page. |
+| `Ctrl+b` / `Ctrl+f` | Move up/down a full page. |
+| `v` | Toggle character selection; move to extend it. |
+| `V` (`Shift+v`) | Toggle whole-line selection; move to extend it. |
+| `Ctrl+v` | Toggle rectangular selection. |
+| `o` | Swap the cursor and selection anchor. |
+| `y` or Enter | Yank the selection to the system clipboard and exit copy mode. |
+| `/` / `?` | Search forward/backward from the copy cursor. |
+| `n` / `N` | Repeat the search in the same/opposite direction. |
+| Escape or `q` | Exit copy mode and restore the previous scroll position. |
+
+For example: **Ctrl+a, [**, navigate with `k`, press `V`, extend with `k/j`,
+then press `y` to copy the selected lines. These plain-letter keys only control
+copy mode while it is active; normal shell/editor input is unchanged.
+Copy mode operates on terminal output, not on the running editor's buffers.
+
+After changing `init.lua`, run `rex config check && rex config reload`, or use
+**Ctrl+a, then r** to reload. No server restart is needed.
+
+Reference: [Rex macOS copy-mode actions and default keys](https://www.superlogical.com/rex/docs/reference/mac-actions.md#action-pane-copy-mode-enter).
+
+## Moving panes between tabs
+
+- **Ctrl+a, then b**: break the focused pane out into a new tab.
+- **Ctrl+a, then m**: choose an existing destination tab for the focused pane.
+
+These use Rex's native `pane.move_to_new_tab` and `pane.move_to_tab` actions.
+Tmux calls tabs “windows”; these shortcuts do not create a separate macOS window.
+
+## Native project picker
+
+Press **Ctrl+a, then f** to search existing Rex sessions and immediate
+subdirectories of `~/`, `~/personal` and `~/work`, including hidden directories.
+Edit `rex/bookmarks.lua` to pin projects in both pickers. Bookmarks appear first
+with a star, followed by running sessions and folders with their own icons.
+Selecting a bookmark reuses a session in that directory or starts one there;
+bookmarked paths don't also appear as ordinary directory rows.
+
+Sessions use the focused terminal's current directory as the title
+(falling back to another terminal, then the session label). Paths and session
+labels distinguish projects with the same name. The picker does not rename sessions.
+
+Enter switches to an existing session or creates a shell session in the selected
+directory. Escape cancels. Directory rows already represented by a local session
+are omitted; multiple existing sessions in the same directory remain selectable.
+Directories are not scanned recursively. Paths are matched literally, not resolved
+through symlinks. The native picker has no preview and is limited to 2,000 entries;
+truncation and unreadable roots are reported in Rex's logs. Missing roots are skipped.
+
+This uses `rex.ui.pick` (API revision 17+, available in preview.21), with no new
+runtime dependencies. At least one local terminal must exist for directory listing;
+without one, existing sessions are still listed. **Ctrl+a, then w** retains Rex's
+standard session switcher. Run `rex config reload` after updating this config.
+Implementation: `picker.lua`, loaded by `init.lua`.
+
+**Ctrl+a, then uppercase L** toggles to the previous still-open session. The
+picker and toggle record up to four local session visits, newest first, in
+`$XDG_CACHE_HOME/rex/session-history.json` (default `~/.cache/rex/session-history.json`).
+Repeat visits are kept unless the session is already first. Closed sessions are
+skipped when toggling. The sidebar and native switcher do not update this history
+on their own. This is implemented by `session_history.lua` using Rex actions and
+Lua file I/O—no watcher or AppleScript.
+
+## Workspace restoration
+
 Rex preview.19 already saves sessions, tabs, splits, pane IDs and working
 directories (`--restore=true` by default). It deliberately does **not** replay
 terminal creation commands when restoring. These helpers reopen interactive apps
@@ -43,7 +124,7 @@ itself before executing an app, so returning to the prompt does not reopen it.
 Plans from the current server instance are never restored. An older-instance
 plan is consumed before launching, preventing repeated startup attempts.
 
-`init.lua` and its keybindings are intentionally unchanged. This automation uses
+The restoration automation does not change `init.lua` or its keybindings. It uses
 separate `rex do` scripts because config-load Lua cannot run event loops/timers.
 
 ### Installation

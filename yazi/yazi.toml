@@ -1,0 +1,7 @@
+   [mgr]
+   # Relative widths: parent directory, current directory, preview
+   ratio = [1, 3, 6]
+
+   [preview]
+   max_width = 3000
+   max_height = 3000

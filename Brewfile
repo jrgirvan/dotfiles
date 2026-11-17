@@ -5,6 +5,8 @@
 tap "FelixKratz/formulae"
 tap "omnisharp/omnisharp-roslyn"
 tap "nikitabobko/tap"
+tap "kora/tap", "https://github.com/xero-internal/tap.kora"
+tap "workbench/tap", "https://github.com/xero-internal/tap.workbench"
 
 # Core (not available in mise)
 brew "bash"    # macOS ships bash 3.2 from 2007
@@ -15,6 +17,7 @@ brew "stow"
 brew "tree"
 brew "btop"    # aqua backend doesn't support macOS
 brew "graphviz" # for go pprof, dot diagrams
+brew "imagemagick" # magick command required by Yazi's zoom plugin
 
 # Language servers (not in mise registry)
 brew "jdtls"    # not in mise registry
@@ -38,6 +41,10 @@ brew "docker-compose"
 brew "docker-buildx"
 brew "docker-credential-helper"
 
+# Work tools (internal GitHub access required)
+brew "kora/tap/koracli"
+brew "workbench/tap/xwb", trusted: true, postinstall: "xwb upgrade"
+
 # jj TUI (not in mise registry)
 brew "lazyjj"
 
@@ -56,5 +63,6 @@ cask "dbeaver-community"
 cask "background-music"
 cask "docker-desktop"
 cask "macshot"
+cask "meetingbar"
 
 cask "font-jetbrains-mono-nerd-font"

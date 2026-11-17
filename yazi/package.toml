@@ -1,0 +1,7 @@
+[[plugin.deps]]
+use = "yazi-rs/plugins:zoom"
+rev = "bebf713"
+hash = "558bbb58e3dd36d488280a8f10e7b904"
+
+[flavor]
+deps = []

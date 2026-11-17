@@ -7,14 +7,6 @@ echo ""
 echo "Running macOS post-install..."
 echo ""
 
-# kubectl krew plugins
-if command -v kubectl-krew &>/dev/null; then
-  echo "==> Installing kubectl krew plugins..."
-  kubectl krew install ctx ns oidc-login 2>/dev/null || true
-else
-  echo "    Skipping krew plugins (krew not installed)"
-fi
-
 # SketchyBar app font
 FONT_PATH="$HOME/Library/Fonts/sketchybar-app-font.ttf"
 if [[ ! -f "$FONT_PATH" ]]; then

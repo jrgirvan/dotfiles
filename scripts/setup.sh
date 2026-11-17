@@ -94,6 +94,12 @@ if [[ "$OS" == "Darwin" ]]; then
   mise install --yes --cd "$HOME/work"
 fi
 
+# --- Step 5c: Install work kubectl plugins (macOS only) ---
+if [[ "$OS" == "Darwin" ]]; then
+  echo "==> Setting up Krew plugins..."
+  bash "$SCRIPT_DIR/krew.sh"
+fi
+
 # --- Step 6: macOS-specific setup ---
 if [[ "$OS" == "Darwin" ]]; then
   echo ""

@@ -7,6 +7,8 @@ vim.pack.add({
 	"https://github.com/folke/ts-comments.nvim", -- Enhance Neovim's native comments
 	"https://github.com/catppuccin/nvim",
 	"https://github.com/stevearc/conform.nvim",
+	"https://github.com/selimacerbas/kitehost.nvim",
+	"https://github.com/selimacerbas/mdkite.nvim",
 	"https://github.com/zbirenbaum/copilot.lua",
 	{
 		src = "https://github.com/theprimeagen/harpoon",
@@ -51,6 +53,7 @@ require("plugins.nvim-treesitter")
 require("plugins.snacks")
 require("plugins.harpoon")
 require("plugins.conform")
+require("plugins.mdkite")
 require("plugins.copilot")
 require("plugins.opencode")
 require("plugins.statusline")

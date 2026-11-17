@@ -25,16 +25,17 @@ jq = "latest"
 lazygit = "latest"
 lua = "latest"
 neovim = "latest"
+"npm:@excalidraw/cli" = "latest"
+"npm:@fsouza/prettierd" = "latest"
 "npm:hunkdiff" = "latest"
+"npm:neovim" = "latest"
+"npm:@opencode/cli" = { version = "latest", allow_builds = ["@opencode/cli"] }
+"npm:@earendil-works/pi-coding-agent" = "latest"
+"npm:portkey" = "latest"
+"npm:prettier" = "latest"
 "npm:typescript" = "latest"
 "npm:typescript-language-server" = "latest"
-"npm:neovim" = "latest"
-"npm:prettier" = "latest"
-"npm:@fsouza/prettierd" = "latest"
 "npm:@vshulcz/deja-vu" = "latest"
-"npm:@kilocode/cli" = "latest"
-"npm:portkey" = "latest"
-"npm:@opencode/cli" = { version = "latest", allow_builds = ["@opencode/cli"] }
 ripgrep = "latest"
 rust-analyzer = "latest"
 sops = "latest"
@@ -46,6 +47,7 @@ tree-sitter = "latest"
 ty = "latest"
 zoxide = "latest"
 tmux = "latest"
+yazi = "latest"
 yq = "latest"
 zls = "latest"
 
@@ -57,6 +59,9 @@ zls = "latest"
 [settings]
 legacy_version_file = true
 minimum_release_age = "1h"
+
+[settings.github]
+credential_command = '"$(mise which gh)" auth token --hostname "$MISE_CREDENTIAL_HOST"'
 
 # btop only has linux builds in aqua, so only install on linux
 [tools.btop]

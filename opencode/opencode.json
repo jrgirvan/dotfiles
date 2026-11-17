@@ -272,7 +272,7 @@
     },
     "deja": {
       "command": [
-        "/Users/john.girvan/.local/share/mise/installs/npm-vshulcz-deja-vu/0.23.5/node_modules/.mise/@vshulcz+deja-vu-darwin-arm64@0.23.5/node_modules/@vshulcz/deja-vu-darwin-arm64/bin/deja",
+        "/Users/john.girvan/.local/share/mise/installs/npm-vshulcz-deja-vu/0.25.0/node_modules/.mise/@vshulcz+deja-vu-darwin-arm64@0.25.0/node_modules/@vshulcz/deja-vu-darwin-arm64/bin/deja",
         "mcp"
       ],
       "type": "local"
