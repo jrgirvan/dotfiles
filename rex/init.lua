@@ -1,25 +1,8 @@
--- Tmux shortcuts, with a native project/session picker on prefix+f.
-local picker = require("picker")
-local session_history = require("session_history")
-local floating_picker = require("floating_picker_prototype")
-rex.action({
-  name = "project_picker",
-  title = "Open Project or Session…",
-  run = function(ctx) session_history.record_switch(ctx, picker.run()) end
-})
-rex.action({
-  name = "floating_project_picker",
-  title = "Open Floating Project Picker…",
-  run = floating_picker.run
-})
-rex.action({
-  name = "last_session",
-  title = "Toggle Last Project Session",
-  run = session_history.last_session
-})
+-- Tmux shortcuts, with Sesh managing project/session selection.
+require("sesh")
 rex.bind("ctrl+a>ctrl+a", "pane.send_key", { key = "ctrl+a" })
-rex.bind("ctrl+a>f", "project_picker")
-rex.bind("ctrl+a>shift+f", "floating_project_picker")
+rex.bind("ctrl+a>f", "sesh_pick")
+rex.bind("ctrl+a>shift+f", "sesh_pick")
 rex.bind("ctrl+a>r", "client.config.reload")
 
 -- Native copy mode owns Vim motions, visual selection, yank and search keys.
@@ -68,7 +51,7 @@ rex.bind("ctrl+9", "client.tab.goto", { index = 9 })
 
 -- Non-overlapping shortcuts from the supplied Herdr translation.
 rex.bind("ctrl+a>w", "session.switch")
-rex.bind("ctrl+a>shift+l", "last_session")
+rex.bind("ctrl+a>shift+l", "sesh_last")
 rex.mode("resize", { exclusive = true })
 rex.bind("resize/enter", "client.mode.exit")
 rex.bind("resize/escape", "client.mode.exit")

@@ -45,39 +45,30 @@ Reference: [Rex macOS copy-mode actions and default keys](https://www.superlogic
 These use Rex's native `pane.move_to_new_tab` and `pane.move_to_tab` actions.
 Tmux calls tabs “windows”; these shortcuts do not create a separate macOS window.
 
-## Native project picker
+## Sesh project/session picker
 
-Press **Ctrl+a, then f** to search existing Rex sessions and immediate
-subdirectories of `~/`, `~/personal` and `~/work`, including hidden directories.
-Edit `rex/bookmarks.lua` to pin projects in both pickers. Bookmarks appear first
-with a star, followed by running sessions and folders with their own icons.
-Selecting a bookmark reuses a session in that directory or starts one there;
-bookmarked paths don't also appear as ordinary directory rows.
+**Ctrl+a, then f** (or **Shift+F**) opens a centered Sesh picker with icons and
+previews. **Ctrl+a, then uppercase L** runs `sesh last`. **Ctrl+a, then w**
+retains Rex's standard session switcher. In zsh, **Alt+s** opens Sesh directly.
 
-Sessions use the focused terminal's current directory as the title
-(falling back to another terminal, then the session label). Paths and session
-labels distinguish projects with the same name. The picker does not rename sessions.
+Sesh is installed with `brew install sesh` (already declared in `Brewfile`).
+`sesh.lua` uses its Homebrew path, `/opt/homebrew/bin/sesh`. Turn on
+**Remote Control** in **Rex Settings → General** so Sesh can switch sessions.
+Without it, Sesh can create a session but cannot display it.
 
-Enter switches to an existing session or creates a shell session in the selected
-directory. Escape cancels. Directory rows already represented by a local session
-are omitted; multiple existing sessions in the same directory remain selectable.
-Directories are not scanned recursively. Paths are matched literally, not resolved
-through symlinks. The native picker has no preview and is limited to 2,000 entries;
-truncation and unreadable roots are reported in Rex's logs. Missing roots are skipped.
+Bookmarks live in `sesh/sesh.toml`, shared with tmux. Sesh auto-detects Rex from
+`REX_BLOCK` when not inside tmux. The existing tmux startup layouts are guarded
+by `TMUX`; Rex opens a normal shell instead. Directory suggestions come from
+zoxide plus `work` and `personal` sources that list immediate subdirectories of
+`~/work/` and `~/personal/`, including directories zoxide hasn't seen. Selecting a directory creates a
+session there or reuses its named session.
 
-This uses `rex.ui.pick` (API revision 17+, available in preview.21), with no new
-runtime dependencies. At least one local terminal must exist for directory listing;
-without one, existing sessions are still listed. **Ctrl+a, then w** retains Rex's
-standard session switcher. Run `rex config reload` after updating this config.
-Implementation: `picker.lua`, loaded by `init.lua`.
+Run `rex config check && rex config reload` after changing Lua configuration.
+For an already-open zsh, run `source ~/.config/zsh/conf.d/65-sesh.zsh`.
 
-**Ctrl+a, then uppercase L** toggles to the previous still-open session. The
-picker and toggle record up to four local session visits, newest first, in
-`$XDG_CACHE_HOME/rex/session-history.json` (default `~/.cache/rex/session-history.json`).
-Repeat visits are kept unless the session is already first. Closed sessions are
-skipped when toggling. The sidebar and native switcher do not update this history
-on their own. This is implemented by `session_history.lua` using Rex actions and
-Lua file I/O—no watcher or AppleScript.
+The former native/floating pickers, bookmarks, history implementation and tests
+are preserved in `docs/archive/rex-session-picker/`. They are no longer loaded.
+The old history cache is left untouched; Sesh uses its own last-session behavior.
 
 ## Workspace restoration
 

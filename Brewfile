@@ -66,3 +66,6 @@ cask "macshot"
 cask "meetingbar"
 
 cask "font-jetbrains-mono-nerd-font"
+
+brew "atlassian/homebrew-acli/acli"
+
